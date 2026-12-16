@@ -63,6 +63,7 @@ emi-dummy.ko
 8250_mtk.ko
 phy-mtk-tphy.ko
 mtk-pmic-wrap.ko
+mt635x-auxadc.ko
 mt6397.ko
 mt63xx-debug.ko
 kfifo_buf.ko
