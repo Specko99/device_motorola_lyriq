@@ -31,7 +31,6 @@ on property:twrp.decrypt.done=true
     stop vendor.keymint-trustonic
 
 on boot
-    start health-hal-2-1
     start vendor.boot-default
     start vendor.vibrator-default
     start vendor.gatekeeper-default
