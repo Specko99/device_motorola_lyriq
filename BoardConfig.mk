@@ -170,6 +170,6 @@ TW_INCLUDE_RESETPROP := true
 BOARD_VENDOR_RAMDISK_USE_LZ4 := true
 BOARD_RAMDISK_USE_LZ4 := true
 TW_INCLUDE_STRACE := true
-TW_LOAD_VENDOR_MODULES := "goodix_brl_u_mmi.ko touchscreen_u_mmi.ko aw862x_v.ko flashlight.ko leds-mt6360.ko"
+TW_LOAD_VENDOR_MODULES := "goodix_brl_u_mmi.ko touchscreen_u_mmi.ko aw862x_v.ko flashlight.ko leds-mt6360.ko mt635x-auxadc.ko"
 TW_LOAD_VENDOR_BOOT_MODULES := true
 TW_SKIP_ADDITIONAL_FSTAB := true
