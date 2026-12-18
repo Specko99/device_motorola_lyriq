@@ -29,6 +29,7 @@ on:
         options:
         - main
         - ofox-14.1
+        - testing
       DEVICE_PATH:
         description: 'Specify your Device Path'
         required: true
